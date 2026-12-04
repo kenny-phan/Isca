@@ -1,0 +1,1325 @@
+2026-12-03 19:49:39,779 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2026-12-03 19:49:39,933 - isca - INFO - SOCRATES compilation disabled.
+2026-12-03 19:49:39,976 - isca - INFO - Emptied run directory '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run'
+2026-12-03 19:49:39,986 - isca - INFO - Writing path_names to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/codebase/_home_ktp9_programs_isca/build/isca/path_names'
+2026-12-03 19:49:39,996 - isca - INFO - Running compiler
+2026-12-03 19:49:40,013 - isca - INFO - Loading basic gfortran environment
+2026-12-03 19:49:42,903 - isca - INFO - Using 8 parallel make job(s) (set ISCA_MAKE_JOBS to override)
+2026-12-03 19:49:42,904 - isca - INFO - /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/codebase/_home_ktp9_programs_isca/build/isca/path_names
+2026-12-03 19:49:44,199 - isca - INFO - .......................................................................................................................................................................................................... Makefile is ready.
+2026-12-03 19:49:44,345 - isca - INFO - make: Nothing to be done for 'all'.
+2026-12-03 19:49:44,397 - isca - INFO - make: 'isca.x' is up to date.
+2026-12-03 19:49:44,398 - isca - INFO - Compilation complete.
+2026-12-03 19:49:44,411 - isca - INFO - Emptied run directory '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run'
+2026-12-03 19:49:44,770 - isca - INFO - Writing namelist to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/input.nml'
+2026-12-03 19:49:44,772 - isca - INFO - Writing field_table to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/field_table'
+2026-12-03 19:49:44,782 - isca - INFO - Writing diag_table to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/diag_table'
+2026-12-03 19:49:44,784 - isca - INFO - Running without restart file
+2026-12-03 19:49:44,788 - isca - INFO - Beginning run 1
+2026-12-03 19:49:44,792 - isca - INFO - process running as 2651641
+2026-12-03 19:49:44,835 - isca - DEBUG - Loading basic gfortran environment
+2026-12-03 19:49:48,636 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2026-12-03 19:49:48,637 - isca - DEBUG - &MPP_IO_NML
+2026-12-03 19:49:48,637 - isca - DEBUG - HEADER_BUFFER_VAL=16384      ,
+2026-12-03 19:49:48,637 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE=T,
+2026-12-03 19:49:48,637 - isca - DEBUG - IO_CLOCKS_ON=F,
+2026-12-03 19:49:48,637 - isca - DEBUG - SHUFFLE=0          ,
+2026-12-03 19:49:48,637 - isca - DEBUG - DEFLATE_LEVEL=-1         ,
+2026-12-03 19:49:48,637 - isca - DEBUG - /
+2026-12-03 19:49:48,638 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2026-12-03 19:49:48,640 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to  6200000.
+2026-12-03 19:49:48,660 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2026-12-03 19:49:48,667 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2026-12-03 19:49:48,667 - isca - DEBUG - X-AXIS = 1024
+2026-12-03 19:49:48,667 - isca - DEBUG - Y-AXIS =    5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-12-03 19:49:48,667 - isca - DEBUG - 5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-12-03 19:49:48,667 - isca - DEBUG - 5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-12-03 19:49:48,790 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2026-12-03 19:49:48,839 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using dry convection scheme.
+2026-12-03 19:49:48,841 - isca - DEBUG - 
+2026-12-03 19:49:48,841 - isca - DEBUG - 
+2026-12-03 19:49:48,841 - isca - DEBUG - Rayleigh Drag in boundary layer.
+2026-12-03 19:49:48,841 - isca - DEBUG - Extent of frictional layer: sigma_b =     0.85
+2026-12-03 19:49:48,841 - isca - DEBUG - Frictional timescale in days:     10.00
+2026-12-03 19:49:48,841 - isca - DEBUG - 
+2026-12-03 19:49:48,841 - isca - DEBUG - 
+2026-12-03 19:49:48,843 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Because gp_surface=.True., setting albedo=0.0
+2026-12-03 19:49:48,843 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Note that if grey radiation scheme != Schneider is used, model will seg-fault b/c gp_surface does not define a t_surf, which is required by most grey schemes.
+2026-12-03 19:49:48,849 - isca - DEBUG - NOTE from PE    0: two_stream_gray_rad: Using Schneider & Liu (2009) radiation scheme for GIANT PLANETS.
+2026-12-03 19:49:49,046 - isca - DEBUG - 
+2026-12-03 19:49:49,046 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,046 - isca - DEBUG - 
+2026-12-03 19:49:49,046 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,046 - isca - DEBUG - 
+2026-12-03 19:49:49,046 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - FATAL from PE   38: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - FATAL from PE   33: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - FATAL from PE   58: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - FATAL from PE   59: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Textr(curr,future):  38:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Uextr(curr,future):  38:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Textr(curr,future):  33:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Uextr(curr,future):  33:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Textr(curr,future):  59:   0*** -1     0.007     0.852
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Uextr(curr,future):  59:   0*** -1     0.000    -0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Textr(curr,future):  58:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - PE, location, Uextr(curr,future):  58:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,047 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,047 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Textr(curr,future):  17:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Uextr(curr,future):  17:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Textr(curr,future):   0:  93  5 30    10.000     9.904
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Uextr(curr,future):   0:  93  5 30     0.142    11.203
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - FATAL from PE    0: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Textr(curr,future):  21:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - FATAL from PE    0: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - FATAL from PE   17: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Textr(curr,future):   5:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,048 - isca - DEBUG - PE, location, Uextr(curr,future):   5:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - FATAL from PE    5: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,048 - isca - DEBUG - 
+2026-12-03 19:49:49,048 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - PE, location, Textr(curr,future):  55:   0*** -1    -0.000     0.000
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - PE, location, Textr(curr,future):  56:   0*** -1     0.000    -0.000
+2026-12-03 19:49:49,049 - isca - DEBUG - PE, location, Uextr(curr,future):  56:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - FATAL from PE   56: spectral_dynamics: temperatures out of valid range
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - PE, location, Textr(curr,future):  46:   0*** -1     0.000    -0.000
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - PE, location, Textr(curr,future):   8:   0*** -1     0.000    -0.000
+2026-12-03 19:49:49,049 - isca - DEBUG - PE, location, Textr(curr,future):   9:   0*** -1     0.000     0.000
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,049 - isca - DEBUG - --------------------------------------------------------------------------
+2026-12-03 19:49:49,049 - isca - DEBUG - MPI_ABORT was invoked on rank 58 in communicator MPI_COMM_WORLD
+2026-12-03 19:49:49,049 - isca - DEBUG - Proc: [[60041,1],58]
+2026-12-03 19:49:49,049 - isca - DEBUG - Errorcode: 1
+2026-12-03 19:49:49,049 - isca - DEBUG - 
+2026-12-03 19:49:49,049 - isca - DEBUG - NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes.
+2026-12-03 19:49:49,049 - isca - DEBUG - You may or may not see output from other processes, depending on
+2026-12-03 19:49:49,049 - isca - DEBUG - exactly when Open MPI kills them.
+2026-12-03 19:49:49,049 - isca - DEBUG - --------------------------------------------------------------------------
+2026-12-03 19:49:49,549 - isca - DEBUG -  
+2026-12-03 19:49:49,549 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-12-03 19:49:49,549 - isca - DEBUG - 
+2026-12-03 19:49:49,549 - isca - DEBUG - Backtrace for this error:
+2026-12-03 19:49:49,549 - isca - DEBUG - #0  0x14ced5bbdbef in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #1  0x14ced610e3d9 in get_float_string
+2026-12-03 19:49:49,549 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,549 - isca - DEBUG - #2  0x14ced610fd80 in write_float_0
+2026-12-03 19:49:49,549 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,549 - isca - DEBUG - #3  0x14ced6106603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,549 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,549 - isca - DEBUG - #4  0x14ced61069c5 in formatted_transfer
+2026-12-03 19:49:49,549 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,549 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #9  0x14ced5ba85cf in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #10  0x14ced5ba867f in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,549 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x1488eefa5bef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x1488ef4f63d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x1488ef4f7d80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x1488ef4ee603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x1488ef4ee9c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x1488eef905cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x1488eef9067f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x1504f140bbef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x1504f195c3d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x1504f195dd80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x1504f1954603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x1504f19549c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x1504f13f65cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x1504f13f667f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x1546a273fbef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x1546a2c903d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x1546a2c91d80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x1546a2c88603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x1546a2c889c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x1546a272a5cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x1546a272a67f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x154e141cebef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x154e1471f3d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x154e14720d80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x154e14717603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x154e147179c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x154e141b95cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x154e141b967f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x14644e938bef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x14644ee893d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x14644ee8ad80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x14644ee81603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x14644ee819c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x14644e9235cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x14644e92367f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x14b5bf229bef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x14b5bf77a3d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x14b5bf77bd80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x14b5bf772603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x14b5bf7729c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x14b5bf2145cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x14b5bf21467f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x14e76f913bef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x14e76fe643d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x14e76fe65d80 in write_float_0
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,550 - isca - DEBUG - #3  0x14e76fe5c603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,550 - isca - DEBUG - #4  0x14e76fe5c9c5 in formatted_transfer
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,550 - isca - DEBUG - #5  0xb22d81 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #9  0x14e76f8fe5cf in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #10  0x14e76f8fe67f in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #0  0x14e6f80bbbef in ???
+2026-12-03 19:49:49,550 - isca - DEBUG - #1  0x14e6f860c3d9 in get_float_string
+2026-12-03 19:49:49,550 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,550 - isca - DEBUG - #2  0x14e6f860dd80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x14e6f8604603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x14e6f86049c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x14e6f80a65cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x14e6f80a667f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x14ef1eb7abef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x14ef1f0cb3d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x14ef1f0ccd80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x14ef1f0c3603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x14ef1f0c39c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x14ef1eb655cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x14ef1eb6567f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x14b861c4bbef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x14b86219c3d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x14b86219dd80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x14b862194603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x14b8621949c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x14b861c365cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x14b861c3667f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x145923cfcbef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x14592424d3d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x14592424ed80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x145924245603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x1459242459c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x145923ce75cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x145923ce767f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x147e27bc1bef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x147e281123d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x147e28113d80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x147e2810a603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x147e2810a9c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x147e27bac5cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x147e27bac67f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x14cefa8c2bef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x14cefae133d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x14cefae14d80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x14cefae0b603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x14cefae0b9c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x14cefa8ad5cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x14cefa8ad67f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x149aa3dbcbef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x149aa430d3d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x149aa430ed80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x149aa4305603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x149aa43059c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #9  0x149aa3da75cf in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #10  0x149aa3da767f in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #0  0x14681dbf0bef in ???
+2026-12-03 19:49:49,551 - isca - DEBUG - #1  0x14681e1413d9 in get_float_string
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,551 - isca - DEBUG - #2  0x14681e142d80 in write_float_0
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,551 - isca - DEBUG - #3  0x14681e139603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,551 - isca - DEBUG - #4  0x14681e1399c5 in formatted_transfer
+2026-12-03 19:49:49,551 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,551 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x14681dbdb5cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x14681dbdb67f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x14dea2668bef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x14dea2bb93d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x14dea2bbad80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x14dea2bb1603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x14dea2bb19c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x14dea26535cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x14dea265367f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x146dc9e06bef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x146dca3573d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x146dca358d80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x146dca34f603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x146dca34f9c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x146dc9df15cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x146dc9df167f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x14ef93942bef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x14ef93e933d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x14ef93e94d80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x14ef93e8b603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x14ef93e8b9c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x14ef9392d5cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x14ef9392d67f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x153ba448fbef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x153ba49e03d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x153ba49e1d80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x153ba49d8603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x153ba49d89c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x153ba447a5cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x153ba447a67f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x15208138abef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x1520818db3d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x1520818dcd80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x1520818d3603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x1520818d39c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x1520813755cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x15208137567f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x1535c3bd8bef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x1535c41293d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x1535c412ad80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x1535c4121603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x1535c41219c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22d81 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x1535c3bc35cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x1535c3bc367f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x14f961fb5bef in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #1  0x14f9625063d9 in get_float_string
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,552 - isca - DEBUG - #2  0x14f962507d80 in write_float_0
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,552 - isca - DEBUG - #3  0x14f9624fe603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,552 - isca - DEBUG - #4  0x14f9624fe9c5 in formatted_transfer
+2026-12-03 19:49:49,552 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,552 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #9  0x14f961fa05cf in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #10  0x14f961fa067f in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,552 - isca - DEBUG - #0  0x14a13bc61bef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x14a13c1b23d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x14a13c1b3d80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x14a13c1aa603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x14a13c1aa9c5 in formatted_transfer
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0xb22d81 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #9  0x14a13bc4c5cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #10  0x14a13bc4c67f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x148518c48bef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x1485191993d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x14851919ad80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x148519191603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x1485191919c5 in formatted_transfer
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #9  0x148518c335cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #10  0x148518c3367f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x153eca38bbef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x153eca8dc3d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x153eca8ddd80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x153eca8d4603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x153eca8d49c5 in formatted_transfer
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #9  0x153eca3765cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #10  0x153eca37667f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x14a990f6dbef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0xb23840 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0x14a990f585cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x14a990f5867f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x147a75f09bef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x147a7645a3d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x147a7645bd80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x147a76452603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x147a764529c5 in formatted_transfer
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #9  0x147a75ef45cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #10  0x147a75ef467f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x1530a8e8abef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0xb23840 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0x1530a8e755cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x1530a8e7567f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x151452c99bef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x1514531ea3d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x1514531ebd80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x1514531e2603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x1514531e29c5 in formatted_transfer
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #9  0x151452c845cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #10  0x151452c8467f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x14bab1b9cbef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x14bab20ed3d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x14bab20eed80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x14bab20e5603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,553 - isca - DEBUG - #4  0x14bab20e59c5 in formatted_transfer
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,553 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #9  0x14bab1b875cf in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #10  0x14bab1b8767f in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #0  0x148c4f212bef in ???
+2026-12-03 19:49:49,553 - isca - DEBUG - #1  0x148c4f7633d9 in get_float_string
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,553 - isca - DEBUG - #2  0x148c4f764d80 in write_float_0
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,553 - isca - DEBUG - #3  0x148c4f75b603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,553 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x148c4f75b9c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x148c4f1fd5cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x148c4f1fd67f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x145bd3e1abef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x145bd436b3d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x145bd436cd80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x145bd4363603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x145bd43639c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x145bd3e055cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x145bd3e0567f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x153969d39bef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x15396a28a3d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x15396a28bd80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x15396a282603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x15396a2829c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x153969d245cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x153969d2467f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x151e17f6dbef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x151e184be3d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x151e184bfd80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x151e184b6603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x151e184b69c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x151e17f585cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x151e17f5867f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x14afadf16bef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x14afae4673d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x14afae468d80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x14afae45f603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x14afae45f9c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x14afadf015cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x14afadf0167f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x146fae1b2bef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x146fae7033d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x146fae704d80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x146fae6fb603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x146fae6fb9c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x146fae19d5cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x146fae19d67f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x152c41f23bef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x152c424743d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x152c42475d80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x152c4246c603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x152c4246c9c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x152c41f0e5cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x152c41f0e67f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #0  0x14a2f517cbef in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #1  0x14a2f56cd3d9 in get_float_string
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,554 - isca - DEBUG - #2  0x14a2f56ced80 in write_float_0
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,554 - isca - DEBUG - #3  0x14a2f56c5603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,554 - isca - DEBUG - #4  0x14a2f56c59c5 in formatted_transfer
+2026-12-03 19:49:49,554 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,554 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #9  0x14a2f51675cf in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #10  0x14a2f516767f in ???
+2026-12-03 19:49:49,554 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x14d051f9dbef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x14d0524ee3d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x14d0524efd80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x14d0524e6603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x14d0524e69c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x14d051f885cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x14d051f8867f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x154083d93bef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x1540842e43d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x1540842e5d80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x1540842dc603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x1540842dc9c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x154083d7e5cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x154083d7e67f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x14ca7964bbef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x14ca79b9c3d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x14ca79b9dd80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x14ca79b94603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x14ca79b949c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x14ca796365cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x14ca7963667f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x14bf26573bef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x14bf26ac43d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x14bf26ac5d80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x14bf26abc603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x14bf26abc9c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x14bf2655e5cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x14bf2655e67f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x14d719b7ebef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x14d71a0cf3d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x14d71a0d0d80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x14d71a0c7603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x14d71a0c79c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x14d719b695cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x14d719b6967f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x153a2332abef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x153a2387b3d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x153a2387cd80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x153a23873603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x153a238739c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x153a233155cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x153a2331567f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x153905addbef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x15390602e3d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x15390602fd80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x153906026603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x1539060269c5 in formatted_transfer
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,555 - isca - DEBUG - #5  0xb22d81 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #9  0x153905ac85cf in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #10  0x153905ac867f in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #0  0x153cff8cbbef in ???
+2026-12-03 19:49:49,555 - isca - DEBUG - #1  0x153cffe1c3d9 in get_float_string
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,555 - isca - DEBUG - #2  0x153cffe1dd80 in write_float_0
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,555 - isca - DEBUG - #3  0x153cffe14603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,555 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,555 - isca - DEBUG - #4  0x153cffe149c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22d81 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x153cff8b65cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x153cff8b667f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x14caba9bcbef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x14cabaf0d3d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x14cabaf0ed80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x14cabaf05603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x14cabaf059c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x14caba9a75cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x14caba9a767f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x14b2c5102bef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x14b2c56533d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x14b2c5654d80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x14b2c564b603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x14b2c564b9c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c65 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x14b2c50ed5cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x14b2c50ed67f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x14999bc54bef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x14999c1a53d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x14999c1a6d80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x14999c19d603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x14999c19d9c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x14999bc3f5cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x14999bc3f67f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x14681d9fbbef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x14681df4c3d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x14681df4dd80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x14681df44603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x14681df449c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x14681d9e65cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x14681d9e667f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x150c53659bef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x150c53baa3d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x150c53babd80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x150c53ba2603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x150c53ba29c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x150c536445cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x150c5364467f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x14e022386bef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x14e0228d73d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x14e0228d8d80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x14e0228cf603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x14e0228cf9c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x14e0223715cf in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #10  0x14e02237167f in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #0  0x145e019bbbef in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #1  0x145e01f0c3d9 in get_float_string
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,556 - isca - DEBUG - #2  0x145e01f0dd80 in write_float_0
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,556 - isca - DEBUG - #3  0x145e01f04603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,556 - isca - DEBUG - #4  0x145e01f049c5 in formatted_transfer
+2026-12-03 19:49:49,556 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,556 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,556 - isca - DEBUG - #9  0x145e019a65cf in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #10  0x145e019a667f in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #0  0x149792963bef in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #1  0x149792eb43d9 in get_float_string
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,557 - isca - DEBUG - #2  0x149792eb5d80 in write_float_0
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,557 - isca - DEBUG - #3  0x149792eac603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,557 - isca - DEBUG - #4  0x149792eac9c5 in formatted_transfer
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,557 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #9  0x14979294e5cf in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #10  0x14979294e67f in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #0  0x14ed2d490bef in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #1  0x14ed2d9e13d9 in get_float_string
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/write_float.def:1249
+2026-12-03 19:49:49,557 - isca - DEBUG - #2  0x14ed2d9e2d80 in write_float_0
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/write.c:1634
+2026-12-03 19:49:49,557 - isca - DEBUG - #3  0x14ed2d9d9603 in formatted_transfer_scalar_write
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2262
+2026-12-03 19:49:49,557 - isca - DEBUG - #4  0x14ed2d9d99c5 in formatted_transfer
+2026-12-03 19:49:49,557 - isca - DEBUG - at ../../../libgfortran/io/transfer.c:2504
+2026-12-03 19:49:49,557 - isca - DEBUG - #5  0xb22c18 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #6  0x4b29ec in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #7  0x501620 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #8  0x404b3c in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #9  0x14ed2d47b5cf in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #10  0x14ed2d47b67f in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #11  0x404b74 in ???
+2026-12-03 19:49:49,557 - isca - DEBUG - #12  0xffffffffffffffff in ???
+2026-12-03 19:49:49,770 - isca - DEBUG - --------------------------------------------------------------------------
+2026-12-03 19:49:49,770 - isca - DEBUG - prterun has exited due to process rank 59 with PID 0 on node a1114u30n01 calling
+2026-12-03 19:49:49,770 - isca - DEBUG - "abort". This may have caused other processes in the application to be
+2026-12-03 19:49:49,770 - isca - DEBUG - terminated by signals sent by prterun (as reported here).
+2026-12-03 19:49:49,770 - isca - DEBUG - --------------------------------------------------------------------------
+Exception in thread background thread for pid 2651641:
+Traceback (most recent call last):
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/threading.py", line 926, in _bootstrap_inner
+    self.run()
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/threading.py", line 870, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 1641, in wrap
+    fn(*rgs, **kwargs)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 2569, in background_thread
+    handle_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 2269, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 869, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+2026-12-03 19:49:49,796 - isca - ERROR - Run 1 failed. See log for details.
+2026-12-03 19:49:49,797 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/home/ktp9/programs/isca/src/extra/python/isca/experiment.py", line 284, in run
+    proc.wait()
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 845, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 869, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ktp9/programs/isca/exp/test_cases/giant_planet/neptune_test_case.py", line 248, in <module>
+    exp.run(1, use_restart=False, overwrite_data=True, num_cores=NCORES)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/experiment.py", line 298, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

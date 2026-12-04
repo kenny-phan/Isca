@@ -1,9 +1,9 @@
 #!/bin/bash -l
 
 #SBATCH --account=pi_mpr49
-#SBATCH --job-name=scratch_giant_planet
-#SBATCH --output=scratch_giant_planet.%j.out
-#SBATCH --error=scratch_giant_planet.%j.err
+#SBATCH --job-name=giant_planet
+#SBATCH --output=giant_planet.%j.out
+#SBATCH --error=giant_planet.%j.err
 #SBATCH --partition=day
 #SBATCH --nodes=1
 #SBATCH --ntasks=64
@@ -30,6 +30,6 @@ export GFDL_WORK=${HOME}/scratch_pi_mpr49/ktp9/isca_work
 export GFDL_DATA=${HOME}/scratch_pi_mpr49/ktp9/isca_data
 
 # --- Run ---
-sed -i "s/^NCORES =.*$/NCORES = $(echo ${SLURM_NTASKS:-1})/" ${GFDL_BASE}/exp/test_cases/giant_planet/scratch_giant_planet_test_case.py
+sed -i "s/^NCORES =.*$/NCORES = $(echo ${SLURM_NTASKS:-1})/" ${GFDL_BASE}/exp/test_cases/giant_planet/giant_planet_test_case.py
 
-python ${GFDL_BASE}/exp/test_cases/giant_planet/scratch_giant_planet_test_case.py
+python ${GFDL_BASE}/exp/test_cases/giant_planet/giant_planet_test_case.py

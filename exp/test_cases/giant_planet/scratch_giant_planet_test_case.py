@@ -101,7 +101,7 @@ exp.namelist = namelist = Namelist({
 
     #Use a large mixed-layer depth, and the Albedo of the CTRL case in Jucker & Gerber, 2017
     'mixed_layer_nml': {
-        'tconst' : 285.,
+        'tconst' : 165, #285.,
         'prescribe_initial_dist':True,
         'evaporation':True,        
     },
@@ -187,27 +187,27 @@ exp.namelist = namelist = Namelist({
         'reference_sea_level_press':  3.0e5,     
     },
     
-#     'constants_nml': {
-# #Set Jupiter constants
-#         'radius':  69860.0e3,
-#         'grav':  26.0,
-#         'omega':  1.7587e-4,
-#         'orbital_period':  4332.589*86400.,
-#         'PSTD':  3.0E+06,
-#         'PSTD_MKS':  3.0E+05,
-#         'rdgas':  3605.38,
-#     },
-
     'constants_nml': {
-#Set Neptune constants
-        'radius':  24622e3, # m 
-        'grav':  11.27, # m/s^2 
-        'omega':  1.08338e-4, # rotation rate, rad /s calc: 16.11  hr/rot = 16.11  * 3600 s/rot > 2 * pi / (16.11 * 3600) rad / s = 1.08338e-4 ,  
-        'orbital_period':  4332.589*86400., # keep jupiter’s orbital period?
-        'PSTD':  3.0E+06, #  mean surface pressure (cgs) dyn cm^-2
-        'PSTD_MKS':  3.0E+05, # mean surface pressure (SI) Pa / Nm ^-2  
-        'rdgas':  3207.56 , # dry air gas content Jkg, R / avg molar mass of atmosphere
+#Set Jupiter constants
+        'radius':  69860.0e3,
+        'grav':  26.0,
+        'omega':  1.7587e-4,
+        'orbital_period':  4332.589*86400.,
+        'PSTD':  3.0E+06,
+        'PSTD_MKS':  3.0E+05,
+        'rdgas':  3605.38,
     },
+
+#     'constants_nml': {
+# #Set Neptune constants
+#         'radius':  24622e3, # m 
+#         'grav':  11.27, # m/s^2 
+#         'omega':  1.08338e-4, # rotation rate, rad /s calc: 16.11  hr/rot = 16.11  * 3600 s/rot > 2 * pi / (16.11 * 3600) rad / s = 1.08338e-4 ,  
+#         'orbital_period':  4332.589*86400., # keep jupiter’s orbital period?
+#         'PSTD':  1.0E+06, #  mean surface pressure (cgs) dyn cm^-2
+#         'PSTD_MKS':  1.0E+05, # mean surface pressure (SI) Pa / Nm ^-2  
+#         'rdgas':  3207.56 , # dry air gas content Jkg, R / avg molar mass of atmosphere
+#     },
  
 # avg molar mass calculation (Burgdorf+ 2001):
 # Neptune: He 14.9%, CH4 2%, He / (He + H2) = 26%, Assume the rest H2? H2 = 83.1

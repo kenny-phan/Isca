@@ -1,14 +1,14 @@
 #!/bin/bash -l
 
 #SBATCH --account=pi_mpr49
-#SBATCH --job-name=isca_neptune
-#SBATCH --output=isca_neptune.%j.out
-#SBATCH --error=isca_neptune.%j.err
+#SBATCH --job-name=isca_neptune_dampcoeff1
+#SBATCH --output=isca_neptune_dampcoeff1.%j.out
+#SBATCH --error=isca_neptune_dampcoeff1.%j.err
 #SBATCH --partition=day
 #SBATCH --nodes=1
 #SBATCH --ntasks=64
 #SBATCH --cpus-per-task=1
-#SBATCH --mem=8G
+#SBATCH --mem=32G
 #SBATCH --time=01:00:00
 #SBATCH --export=ALL
 

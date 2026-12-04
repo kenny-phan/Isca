@@ -348,6 +348,7 @@ class Experiment(Logger, EventEmitter):
             self.write_field_table(outdir)
             self.write_diag_table(outdir)
             self.codebase.write_source_control_status(P(outdir, 'git_hash_used.txt'))
+            sh.cp([self.rundir + "/logfile*", outdir]) # new line
 
         self.clear_rundir()
         self.emit('run:finished', self, i)

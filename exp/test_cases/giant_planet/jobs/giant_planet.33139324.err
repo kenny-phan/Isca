@@ -1,0 +1,332 @@
+2026-11-12 13:25:12,632 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2026-11-12 13:25:13,299 - isca - INFO - SOCRATES compilation disabled.
+2026-11-12 13:25:13,563 - isca - INFO - Emptied run directory '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run'
+2026-11-12 13:25:13,591 - isca - INFO - Writing path_names to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/codebase/_home_ktp9_programs_isca/build/isca/path_names'
+2026-11-12 13:25:13,759 - isca - INFO - Running compiler
+2026-11-12 13:25:14,005 - isca - INFO - Loading basic gfortran environment
+2026-11-12 13:25:16,731 - isca - INFO - Using 8 parallel make job(s) (set ISCA_MAKE_JOBS to override)
+2026-11-12 13:25:16,995 - isca - INFO - /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/codebase/_home_ktp9_programs_isca/build/isca/path_names
+2026-11-12 13:25:28,122 - isca - INFO - .......................................................................................................................................................................................................... Makefile is ready.
+2026-11-12 13:25:28,752 - isca - INFO - make: Nothing to be done for 'all'.
+2026-11-12 13:25:28,830 - isca - INFO - make: 'isca.x' is up to date.
+2026-11-12 13:25:28,831 - isca - INFO - Compilation complete.
+2026-11-12 13:25:29,053 - isca - INFO - Emptied run directory '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run'
+2026-11-12 13:25:31,428 - isca - INFO - Writing namelist to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/input.nml'
+2026-11-12 13:25:31,461 - isca - INFO - Writing field_table to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/field_table'
+2026-11-12 13:25:31,480 - isca - INFO - Writing diag_table to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/diag_table'
+2026-11-12 13:25:31,483 - isca - INFO - Running without restart file
+2026-11-12 13:25:31,497 - isca - INFO - Beginning run 1
+2026-11-12 13:25:31,505 - isca - INFO - process running as 493415
+2026-11-12 13:25:31,518 - isca - DEBUG - Loading basic gfortran environment
+2026-11-12 13:25:35,609 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2026-11-12 13:25:35,610 - isca - DEBUG - &MPP_IO_NML
+2026-11-12 13:25:35,610 - isca - DEBUG - HEADER_BUFFER_VAL=16384      ,
+2026-11-12 13:25:35,610 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE=T,
+2026-11-12 13:25:35,610 - isca - DEBUG - IO_CLOCKS_ON=F,
+2026-11-12 13:25:35,610 - isca - DEBUG - SHUFFLE=0          ,
+2026-11-12 13:25:35,610 - isca - DEBUG - DEFLATE_LEVEL=-1         ,
+2026-11-12 13:25:35,610 - isca - DEBUG - /
+2026-11-12 13:25:35,612 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2026-11-12 13:25:35,613 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to  6200000.
+2026-11-12 13:25:35,654 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2026-11-12 13:25:35,694 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2026-11-12 13:25:35,694 - isca - DEBUG - X-AXIS = 1024
+2026-11-12 13:25:35,694 - isca - DEBUG - Y-AXIS =    5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-11-12 13:25:35,694 - isca - DEBUG - 5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-11-12 13:25:35,694 - isca - DEBUG - 5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-11-12 13:25:35,790 - isca - DEBUG - mean surface pressure=3000.0000 mb
+2026-11-12 13:25:35,841 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using dry convection scheme.
+2026-11-12 13:25:35,844 - isca - DEBUG - 
+2026-11-12 13:25:35,844 - isca - DEBUG - 
+2026-11-12 13:25:35,845 - isca - DEBUG - Rayleigh Drag in boundary layer.
+2026-11-12 13:25:35,845 - isca - DEBUG - Extent of frictional layer: sigma_b =     0.85
+2026-11-12 13:25:35,845 - isca - DEBUG - Frictional timescale in days:     10.00
+2026-11-12 13:25:35,845 - isca - DEBUG - 
+2026-11-12 13:25:35,845 - isca - DEBUG - 
+2026-11-12 13:25:35,847 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Because gp_surface=.True., setting albedo=0.0
+2026-11-12 13:25:35,847 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Note that if grey radiation scheme != Schneider is used, model will seg-fault b/c gp_surface does not define a t_surf, which is required by most grey schemes.
+2026-11-12 13:25:35,917 - isca - DEBUG - NOTE from PE    0: two_stream_gray_rad: Using Schneider & Liu (2009) radiation scheme for GIANT PLANETS.
+2026-11-12 13:25:37,107 - isca - DEBUG - 
+2026-11-12 13:25:37,107 - isca - DEBUG - 
+2026-11-12 13:25:37,107 - isca - WARNING - WARNING from PE   59: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.71189E+002, Max:   2.04185E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,107 - isca - DEBUG - 
+2026-11-12 13:25:37,107 - isca - WARNING - WARNING from PE   60: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.19260E+002, Max:   1.72240E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,107 - isca - DEBUG - 
+2026-11-12 13:25:37,108 - isca - DEBUG - 
+2026-11-12 13:25:37,108 - isca - WARNING - WARNING from PE   59: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.53351E+002, Max:   2.80147E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,108 - isca - DEBUG - 
+2026-11-12 13:25:37,108 - isca - DEBUG - 
+2026-11-12 13:25:37,108 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   55: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.99324E+002, Max:   2.33211E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   56: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.97853E+002, Max:   2.58350E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   57: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.94465E+002, Max:   2.50805E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   58: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.83545E+002, Max:   2.33741E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   53: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.67139E+002, Max:   3.08740E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   54: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.55874E+002, Max:   2.31540E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   56: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.59568E+002, Max:   2.38923E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   57: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.62445E+002, Max:   2.97116E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   58: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.31862E+002, Max:   2.63625E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   55: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.16870E+002, Max:   2.17067E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   53: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.10473E+002, Max:   1.94078E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   54: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -4.21832E+002, Max:   2.43137E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - WARNING - WARNING from PE   36: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -5.06956E+001, Max:   5.00225E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,109 - isca - DEBUG - 
+2026-11-12 13:25:37,110 - isca - WARNING - WARNING from PE   10: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.94289E+002, Max:   2.14588E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,110 - isca - DEBUG - 
+2026-11-12 13:25:37,110 - isca - DEBUG - 
+2026-11-12 13:25:37,110 - isca - WARNING - WARNING from PE   37: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -6.37488E+001, Max:   5.26114E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,110 - isca - DEBUG - 
+2026-11-12 13:25:37,110 - isca - WARNING - WARNING from PE   11: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.46337E+002, Max:   7.78183E+001) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,110 - isca - DEBUG - 
+2026-11-12 13:25:37,110 - isca - DEBUG - 
+2026-11-12 13:25:37,110 - isca - WARNING - WARNING from PE   10: diag_manager_mod::send_data_3d: A value for dynamics in field vcomp (Min:  -1.65658E+002, Max:   4.15207E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-12 13:25:37,110 - isca - DEBUG - 
+2026-11-12 13:25:37,245 - isca - DEBUG - 
+2026-11-12 13:25:37,245 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,245 - isca - DEBUG - 
+2026-11-12 13:25:37,245 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,245 - isca - DEBUG - 
+2026-11-12 13:25:37,245 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,245 - isca - DEBUG - 
+2026-11-12 13:25:37,245 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,247 - isca - DEBUG - 
+2026-11-12 13:25:37,247 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,247 - isca - DEBUG - 
+2026-11-12 13:25:37,247 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,248 - isca - DEBUG - 
+2026-11-12 13:25:37,248 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,249 - isca - DEBUG - 
+2026-11-12 13:25:37,249 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,249 - isca - DEBUG - 
+2026-11-12 13:25:37,249 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,249 - isca - DEBUG - 
+2026-11-12 13:25:37,249 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-12 13:25:37,249 - isca - DEBUG - 
+2026-11-12 13:25:37,249 - isca - DEBUG - Backtrace for this error:
+2026-11-12 13:25:37,762 - isca - DEBUG - #0  0x14f28cd4fbef in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #7  0x14f28cd3a5cf in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #8  0x14f28cd3a67f in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,762 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x148e1091bbef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x148e109065cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x148e1090667f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x14dd44799bef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x14dd447845cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x14dd4478467f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x150298344bef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb442e in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x15029832f5cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x15029832f67f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x152e971acbef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x152e971975cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x152e9719767f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x146acc6d8bef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x146acc6c35cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x146acc6c367f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x14d1dbd84bef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb442e in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x14d1dbd6f5cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x14d1dbd6f67f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x14970cb53bef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x14970cb3e5cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x14970cb3e67f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x148945f7bbef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x148945f665cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x148945f6667f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x14ae3d95fbef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x14ae3d94a5cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x14ae3d94a67f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #0  0x149a34f32bef in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #1  0xbb64a1 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #2  0x57eb36 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #3  0x5a47a9 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #4  0x497efc in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #5  0x8d9530 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #6  0x404b3c in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #7  0x149a34f1d5cf in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #8  0x149a34f1d67f in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #9  0x404b74 in ???
+2026-11-12 13:25:37,763 - isca - DEBUG - #10  0xffffffffffffffff in ???
+2026-11-12 13:25:38,387 - isca - DEBUG - --------------------------------------------------------------------------
+2026-11-12 13:25:38,388 - isca - DEBUG - prterun noticed that process rank 9 with PID 496306 on node a1114u19n01 exited on
+2026-11-12 13:25:38,388 - isca - DEBUG - signal 11 (Segmentation fault).
+2026-11-12 13:25:38,388 - isca - DEBUG - --------------------------------------------------------------------------
+Exception in thread background thread for pid 493415:
+Traceback (most recent call last):
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/threading.py", line 926, in _bootstrap_inner
+    self.run()
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/threading.py", line 870, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 1641, in wrap
+    fn(*rgs, **kwargs)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 2569, in background_thread
+    handle_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 2269, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 869, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_139: 
+
+  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+2026-11-12 13:25:38,412 - isca - ERROR - Run 1 failed. See log for details.
+2026-11-12 13:25:38,412 - isca - ERROR - Error: ErrorReturnCode_139('\n\n  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/home/ktp9/programs/isca/src/extra/python/isca/experiment.py", line 284, in run
+    proc.wait()
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 845, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 869, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_139: 
+
+  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ktp9/programs/isca/exp/test_cases/giant_planet/giant_planet_test_case.py", line 212, in <module>
+    exp.run(1, use_restart=False, num_cores=NCORES)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/experiment.py", line 298, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

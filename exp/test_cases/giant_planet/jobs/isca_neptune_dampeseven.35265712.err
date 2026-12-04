@@ -1,0 +1,530 @@
+2026-11-30 23:03:46,390 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2026-11-30 23:03:46,722 - isca - INFO - SOCRATES compilation disabled.
+2026-11-30 23:03:46,791 - isca - INFO - Emptied run directory '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run'
+2026-11-30 23:03:46,802 - isca - INFO - Writing path_names to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/codebase/_home_ktp9_programs_isca/build/isca/path_names'
+2026-11-30 23:03:46,820 - isca - INFO - Running compiler
+2026-11-30 23:03:46,859 - isca - INFO - Loading basic gfortran environment
+2026-11-30 23:03:49,909 - isca - INFO - Using 8 parallel make job(s) (set ISCA_MAKE_JOBS to override)
+2026-11-30 23:03:49,911 - isca - INFO - /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/codebase/_home_ktp9_programs_isca/build/isca/path_names
+2026-11-30 23:03:53,218 - isca - INFO - .......................................................................................................................................................................................................... Makefile is ready.
+2026-11-30 23:03:53,612 - isca - INFO - make: Nothing to be done for 'all'.
+2026-11-30 23:03:53,668 - isca - INFO - make: 'isca.x' is up to date.
+2026-11-30 23:03:53,669 - isca - INFO - Compilation complete.
+2026-11-30 23:03:53,703 - isca - INFO - Emptied run directory '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run'
+2026-11-30 23:03:54,737 - isca - INFO - Writing namelist to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/input.nml'
+2026-11-30 23:03:54,741 - isca - INFO - Writing field_table to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/field_table'
+2026-11-30 23:03:54,755 - isca - INFO - Writing diag_table to '/home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/diag_table'
+2026-11-30 23:03:54,759 - isca - INFO - Running without restart file
+2026-11-30 23:03:54,766 - isca - INFO - Beginning run 1
+2026-11-30 23:03:54,770 - isca - INFO - process running as 2122807
+2026-11-30 23:03:54,785 - isca - DEBUG - Loading basic gfortran environment
+2026-11-30 23:03:58,629 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2026-11-30 23:03:58,631 - isca - DEBUG - &MPP_IO_NML
+2026-11-30 23:03:58,631 - isca - DEBUG - HEADER_BUFFER_VAL=16384      ,
+2026-11-30 23:03:58,631 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE=T,
+2026-11-30 23:03:58,631 - isca - DEBUG - IO_CLOCKS_ON=F,
+2026-11-30 23:03:58,631 - isca - DEBUG - SHUFFLE=0          ,
+2026-11-30 23:03:58,631 - isca - DEBUG - DEFLATE_LEVEL=-1         ,
+2026-11-30 23:03:58,631 - isca - DEBUG - /
+2026-11-30 23:03:58,633 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2026-11-30 23:03:58,635 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   620000.
+2026-11-30 23:03:58,681 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2026-11-30 23:03:58,696 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2026-11-30 23:03:58,696 - isca - DEBUG - X-AXIS = 1024
+2026-11-30 23:03:58,696 - isca - DEBUG - Y-AXIS =    5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-11-30 23:03:58,696 - isca - DEBUG - 5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-11-30 23:03:58,696 - isca - DEBUG - 5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+2026-11-30 23:03:58,874 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2026-11-30 23:03:58,951 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using dry convection scheme.
+2026-11-30 23:03:58,955 - isca - DEBUG - 
+2026-11-30 23:03:58,955 - isca - DEBUG - 
+2026-11-30 23:03:58,955 - isca - DEBUG - Rayleigh Drag in boundary layer.
+2026-11-30 23:03:58,955 - isca - DEBUG - Extent of frictional layer: sigma_b =     0.85
+2026-11-30 23:03:58,955 - isca - DEBUG - Frictional timescale in days:     10.00
+2026-11-30 23:03:58,955 - isca - DEBUG - 
+2026-11-30 23:03:58,955 - isca - DEBUG - 
+2026-11-30 23:03:58,957 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Because gp_surface=.True., setting albedo=0.0
+2026-11-30 23:03:58,958 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Note that if grey radiation scheme != Schneider is used, model will seg-fault b/c gp_surface does not define a t_surf, which is required by most grey schemes.
+2026-11-30 23:03:58,972 - isca - DEBUG - NOTE from PE    0: two_stream_gray_rad: Using Schneider & Liu (2009) radiation scheme for GIANT PLANETS.
+2026-11-30 23:03:59,947 - isca - DEBUG - 
+2026-11-30 23:03:59,947 - isca - WARNING - WARNING from PE   44: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -3.67623E+002, Max:   4.02783E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,947 - isca - DEBUG - 
+2026-11-30 23:03:59,947 - isca - DEBUG - 
+2026-11-30 23:03:59,947 - isca - WARNING - WARNING from PE   25: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.46543E+002, Max:   3.85894E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,947 - isca - DEBUG - 
+2026-11-30 23:03:59,948 - isca - DEBUG - 
+2026-11-30 23:03:59,948 - isca - WARNING - WARNING from PE   49: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.41398E+002, Max:   4.08899E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,949 - isca - DEBUG - 
+2026-11-30 23:03:59,949 - isca - DEBUG - 
+2026-11-30 23:03:59,949 - isca - WARNING - WARNING from PE   18: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.16343E+002, Max:   3.95355E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,949 - isca - DEBUG - 
+2026-11-30 23:03:59,950 - isca - DEBUG - 
+2026-11-30 23:03:59,950 - isca - DEBUG - 
+2026-11-30 23:03:59,950 - isca - WARNING - WARNING from PE   12: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -3.47723E+002, Max:   4.19234E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,950 - isca - DEBUG - 
+2026-11-30 23:03:59,950 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE   13: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.30607E+002, Max:   4.21684E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE    9: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.54179E+002, Max:   3.72871E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE    2: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -3.46453E+002, Max:   4.05068E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE    1: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.44911E+002, Max:   3.61953E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE    6: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.49379E+002, Max:   4.08202E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE    3: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -3.67334E+002, Max:   4.20155E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,951 - isca - WARNING - WARNING from PE   11: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.13238E+002, Max:   3.75815E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,951 - isca - DEBUG - 
+2026-11-30 23:03:59,953 - isca - DEBUG - 
+2026-11-30 23:03:59,953 - isca - WARNING - WARNING from PE    4: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.58509E+002, Max:   4.13068E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,953 - isca - DEBUG - 
+2026-11-30 23:03:59,954 - isca - DEBUG - 
+2026-11-30 23:03:59,955 - isca - DEBUG - 
+2026-11-30 23:03:59,955 - isca - WARNING - WARNING from PE   54: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.00522E+002, Max:   3.97546E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,955 - isca - DEBUG - 
+2026-11-30 23:03:59,955 - isca - WARNING - WARNING from PE   53: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -3.61789E+002, Max:   4.10886E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:03:59,955 - isca - DEBUG - 
+2026-11-30 23:04:00,222 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   44: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.43468E+002, Max:   4.80499E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   48: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.21574E+002, Max:   4.76004E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   47: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.09687E+002, Max:   4.93803E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   46: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.03942E+002, Max:   5.02673E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   45: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.01483E+002, Max:   5.01009E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   25: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.19354E+002, Max:   6.03746E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   52: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.30403E+002, Max:   5.07836E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,223 - isca - WARNING - WARNING from PE   49: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.18194E+002, Max:   5.81445E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,223 - isca - DEBUG - 
+2026-11-30 23:04:00,225 - isca - DEBUG - 
+2026-11-30 23:04:00,225 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   18: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.26331E+002, Max:   5.52111E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   11: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.84272E+002, Max:   5.52033E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   10: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.75375E+002, Max:   2.23451E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   12: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.99669E+002, Max:   4.45184E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   59: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.16456E+002, Max:   4.80753E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   60: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.06071E+002, Max:   5.13828E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE    1: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.64511E+002, Max:   5.79169E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE    9: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.17568E+002, Max:   6.40973E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   13: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.76935E+002, Max:   5.73861E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   62: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.24761E+002, Max:   4.49892E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE    2: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.55418E+002, Max:   4.44357E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE   61: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.35974E+002, Max:   4.88837E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,226 - isca - WARNING - WARNING from PE    3: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.36467E+002, Max:   4.82511E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,226 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - WARNING - WARNING from PE   17: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.57936E+002, Max:   5.00649E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - WARNING - WARNING from PE    6: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -6.14904E+002, Max:   5.98021E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - WARNING - WARNING from PE   43: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.54930E+002, Max:   5.20457E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,227 - isca - WARNING - WARNING from PE    4: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.91250E+002, Max:   6.04054E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,227 - isca - DEBUG - 
+2026-11-30 23:04:00,229 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - WARNING - WARNING from PE   56: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.33914E+002, Max:   4.80813E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - WARNING - WARNING from PE   57: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -4.96522E+002, Max:   5.09884E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - WARNING - WARNING from PE   58: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.26968E+002, Max:   4.84634E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - WARNING - WARNING from PE   55: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.24355E+002, Max:   4.86033E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - WARNING - WARNING from PE   53: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.93187E+002, Max:   4.70272E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,230 - isca - WARNING - WARNING from PE   54: diag_manager_mod::send_data_3d: A value for dynamics in field ucomp (Min:  -5.08888E+002, Max:   5.20662E+002) is outside the range [ -4.00000E+002,  4.00000E+002].
+2026-11-30 23:04:00,230 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,429 - isca - DEBUG - 
+2026-11-30 23:04:00,429 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - FATAL from PE   50: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - FATAL from PE    0: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - FATAL from PE    4: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - FATAL from PE    7: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,430 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Textr(curr,future):  50:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Uextr(curr,future):  50:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Textr(curr,future):  25:   0*** -1     0.000     0.053
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Textr(curr,future):  24:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Textr(curr,future):   2:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Uextr(curr,future):   2:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Textr(curr,future):   0:  90  4 30    59.686-10483.294
+2026-11-30 23:04:00,430 - isca - DEBUG - PE, location, Uextr(curr,future):   0:  90  4 30   -15.537   -63.313
+2026-11-30 23:04:00,430 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - FATAL from PE    0: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):   4:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Uextr(curr,future):   4:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):   7: ****** -1     0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Uextr(curr,future):   7: ****** -1     0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - FATAL from PE    2: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - FATAL from PE   62: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - FATAL from PE   61: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - FATAL from PE   60: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,431 - isca - DEBUG - 
+2026-11-30 23:04:00,431 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):  10: ****** -1     0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):  31:   0*** -1    -0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):  63:   0*** -1     0.000    -0.612
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Uextr(curr,future):  63:   0*** -1     1.937     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):  62:   0*** -1     0.006    -0.567
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Uextr(curr,future):  62:   0*** -1    -0.197     0.271
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Textr(curr,future):  37:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,431 - isca - DEBUG - PE, location, Uextr(curr,future):  37:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,432 - isca - DEBUG - PE, location, Textr(curr,future):  61:   0*** -1    -0.007    -0.348
+2026-11-30 23:04:00,432 - isca - DEBUG - PE, location, Uextr(curr,future):  61:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,432 - isca - DEBUG - PE, location, Textr(curr,future):  60:   0*** -1    -0.007    -0.892
+2026-11-30 23:04:00,432 - isca - DEBUG - PE, location, Uextr(curr,future):  60:   0*** -1     0.000     0.000
+2026-11-30 23:04:00,432 - isca - DEBUG - PE, location, Textr(curr,future):  36:   0*** -1    -9.708     0.000
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - FATAL from PE   37: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - FATAL from PE   63: spectral_dynamics: temperatures out of valid range
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+2026-11-30 23:04:00,432 - isca - DEBUG - 
+2026-11-30 23:04:00,432 - isca - DEBUG - Backtrace for this error:
+2026-11-30 23:04:00,433 - isca - DEBUG - --------------------------------------------------------------------------
+2026-11-30 23:04:00,433 - isca - DEBUG - MPI_ABORT was invoked on rank 7 in communicator MPI_COMM_WORLD
+2026-11-30 23:04:00,433 - isca - DEBUG - Proc: [[3296,1],7]
+2026-11-30 23:04:00,433 - isca - DEBUG - Errorcode: 1
+2026-11-30 23:04:00,433 - isca - DEBUG - 
+2026-11-30 23:04:00,433 - isca - DEBUG - NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes.
+2026-11-30 23:04:00,434 - isca - DEBUG - You may or may not see output from other processes, depending on
+2026-11-30 23:04:00,434 - isca - DEBUG - exactly when Open MPI kills them.
+2026-11-30 23:04:00,434 - isca - DEBUG - --------------------------------------------------------------------------
+2026-11-30 23:04:00,952 - isca - DEBUG - --------------------------------------------------------------------------
+2026-11-30 23:04:00,952 - isca - DEBUG - prterun has exited due to process rank 2 with PID 0 on node a1114u29n01 calling
+2026-11-30 23:04:00,952 - isca - DEBUG - "abort". This may have caused other processes in the application to be
+2026-11-30 23:04:00,952 - isca - DEBUG - terminated by signals sent by prterun (as reported here).
+2026-11-30 23:04:00,952 - isca - DEBUG - --------------------------------------------------------------------------
+2026-11-30 23:04:00,957 - isca - DEBUG -  
+Exception in thread background thread for pid 2122807:
+Traceback (most recent call last):
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/threading.py", line 926, in _bootstrap_inner
+    self.run()
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/threading.py", line 870, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 1641, in wrap
+    fn(*rgs, **kwargs)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 2569, in background_thread
+    handle_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 2269, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 869, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+2026-11-30 23:04:00,979 - isca - ERROR - Run 1 failed. See log for details.
+2026-11-30 23:04:00,980 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/home/ktp9/programs/isca/src/extra/python/isca/experiment.py", line 284, in run
+    proc.wait()
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 845, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/home/ktp9/.conda/envs/isca/lib/python3.7/site-packages/sh.py", line 869, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /home/ktp9/scratch_pi_mpr49/ktp9/isca_work/experiment/giant_planet_test_experiment/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ktp9/programs/isca/exp/test_cases/giant_planet/neptune_test_case.py", line 248, in <module>
+    exp.run(1, use_restart=False, overwrite_data=True, num_cores=NCORES)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/home/ktp9/programs/isca/src/extra/python/isca/experiment.py", line 298, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError
