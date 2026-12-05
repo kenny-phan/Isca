@@ -5,7 +5,7 @@ import numpy as np
 
 from isca import IscaCodeBase, DiagTable, Experiment, Namelist, GFDL_BASE
 
-NCORES = 64
+NCORES = 8
 
 # a CodeBase can be a directory on the computer,
 # useful for iterative development
@@ -26,8 +26,8 @@ exp = Experiment('giant_planet_test_experiment', codebase=cb)
 
 #Tell model how to write diagnostics
 diag = DiagTable()
-diag.add_file('atmos_monthly', 30, 'days', time_units='days')
-
+#diag.add_file('atmos_monthly', 30, 'days', time_units='days')
+diag.add_file('atmos_daily', 1, 'days', time_units='days')
 #Tell model which diagnostics to write
 diag.add_field('dynamics', 'ps', time_avg=True)
 diag.add_field('dynamics', 'bk')
@@ -37,6 +37,8 @@ diag.add_field('dynamics', 'vcomp', time_avg=True)
 diag.add_field('dynamics', 'temp', time_avg=True)
 diag.add_field('dynamics', 'vor', time_avg=True)
 diag.add_field('dynamics', 'div', time_avg=True)
+diag.add_field('two_stream', 'olr', time_avg=True) 
+diag.add_field('two_stream', 'swdn_toa', time_avg=True) 
 
 exp.diag_table = diag
 
@@ -46,7 +48,7 @@ exp.clear_rundir()
 #s Namelist changes from default values
 exp.namelist = namelist = Namelist({
     'main_nml': {
-     'days'   : 30,	
+     'days'   : 1,	
      'hours'  : 0,
      'minutes': 0,
      'seconds': 0,			
@@ -209,6 +211,6 @@ exp.namelist = namelist = Namelist({
 if __name__=="__main__":
     cb.compile()  # compile the source code to working directory $GFDL_WORK/codebase
 
-    exp.run(1, use_restart=False, num_cores=NCORES)
-    for i in range(2,121):
-        exp.run(i, num_cores=NCORES)
+    exp.run(1, use_restart=False, num_cores=NCORES, save_run=True)
+    #for i in range(2,121):
+    #    exp.run(i, num_cores=NCORES)

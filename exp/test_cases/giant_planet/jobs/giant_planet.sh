@@ -6,11 +6,15 @@
 #SBATCH --error=giant_planet.%j.err
 #SBATCH --partition=day
 #SBATCH --nodes=1
-#SBATCH --ntasks=64
+#SBATCH --ntasks=8
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=32G
-#SBATCH --time=01:00:00
+#SBATCH --time=12:00:00
 #SBATCH --export=ALL
+
+# --- Variables --- 
+
+PYPATH="${GFDL_BASE}/exp/test_cases/giant_planet/giant_planet_init_test.py"
 
 # --- Activate the Isca conda env FIRST ---
 source /apps/software/system/software/miniconda/24.11.3/etc/profile.d/conda.sh
@@ -27,9 +31,9 @@ source ~/programs/isca/src/extra/env/gfortran
 # --- Isca paths ---
 export GFDL_BASE=${HOME}/programs/isca
 export GFDL_WORK=${HOME}/scratch_pi_mpr49/ktp9/isca_work
-export GFDL_DATA=${HOME}/scratch_pi_mpr49/ktp9/isca_data
+export GFDL_DATA=${HOME}/project_pi_mpr49/ktp9/isca_data
 
 # --- Run ---
-sed -i "s/^NCORES =.*$/NCORES = $(echo ${SLURM_NTASKS:-1})/" ${GFDL_BASE}/exp/test_cases/giant_planet/giant_planet_test_case.py
+sed -i "s/^NCORES =.*$/NCORES = $(echo ${SLURM_NTASKS:-1})/" "$PYPATH"
 
-python ${GFDL_BASE}/exp/test_cases/giant_planet/giant_planet_test_case.py
+python "$PYPATH"

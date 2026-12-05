@@ -22,7 +22,7 @@ cb = IscaCodeBase.from_directory(GFDL_BASE)
 
 # create an Experiment object to handle the configuration of model parameters
 # and output diagnostics
-exp = Experiment('giant_planet_test_experiment', codebase=cb)
+exp = Experiment('neptune_test_experiment', codebase=cb)
 
 #Tell model how to write diagnostics
 diag = DiagTable()
@@ -143,7 +143,7 @@ exp.namelist = namelist = Namelist({
     },
 
     'fms_nml': {
-        'domains_stack_size': 6200000 #Setting size of stack available to model, this can be decreased when not running at a high resolution. 
+        'domains_stack_size': 620000000 #Setting size of stack available to model, this can be decreased when not running at a high resolution. 
     },
 
     'fms_io_nml': { # smth to do w files
@@ -172,10 +172,10 @@ exp.namelist = namelist = Namelist({
         'robert_coeff':0.03,
 
         # change for resolution
-        'num_fourier':  213, #Number of Fourier modes
-        'num_spherical':  214, #Number of spherical harmonics in triangular truncation, num_fourier+1
-        'lon_max':  1024, #Lon grid points
-        'lat_max':  320, #Lat grid points
+        'num_fourier':  85, #Number of Fourier modes
+        'num_spherical':  86, #Number of spherical harmonics in triangular truncation, num_fourier+1
+        'lon_max':  256, #Lon grid points
+        'lat_max':  128, #Lat grid points
         'num_levels':  30, #Number of vertical levels, can be ~random
         # change for resolution ^
         
@@ -206,8 +206,8 @@ exp.namelist = namelist = Namelist({
 #     },
 
     'constants_nml': {
-#Set Neptune constants
-        'radius':  24622e3, # m 
+#Set Planet constants
+        'radius':  24764e3, # m R_eq from Seidelmann+ 2007
         'grav':  11.27, # m/s^2 
         'omega':  1.08338e-4, # rotation rate, rad /s calc: 16.11  hr/rot = 16.11  * 3600 s/rot > 2 * pi / (16.11 * 3600) rad / s = 1.08338e-4 ,  
         'orbital_period':  4332.589*86400., # keep jupiter’s orbital period?

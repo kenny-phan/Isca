@@ -283,20 +283,35 @@ class Experiment(Logger, EventEmitter):
             self.log.info('process running as {}'.format(proc.process.pid))
             proc.wait()
             completed = True
+
+        #AI
         except KeyboardInterrupt as e:
             self.log.error("Manual interrupt, killing process.")
             proc.process.terminate()
             proc.wait()
-            #log.info("Cleaning run directory.")
-            #self.clear_rundir()
+            # preserve the interrupted run directory for debugging
+            failedir = P(self.workdir, 'failed_run_%04d' % i)
+            if os.path.exists(failedir):
+                sh.rm('-r', failedir)
+            sh.mv(self.rundir, failedir)
+            mkdir(self.rundir)
+            self.log.info('Preserved interrupted run directory at %r' % failedir)
             raise e
         except sh.ErrorReturnCode as e:
             completed = False
-            self.log.error("Run %d failed. See log for details." % i)
+            self.log.error("Run %d failed. See log for details." % i, e.exit_code)
             self.log.error("Error: %r" % e)
+            # preserve the failed run directory for debugging
+            failedir = P(self.workdir, 'failed_run_%04d' % i)
+            if os.path.exists(failedir):
+                sh.rm('-r', failedir)
+            sh.mv(self.rundir, failedir)
+            mkdir(self.rundir)
+            self.log.info('Preserved failed run directory at %r' % failedir)
             self.emit('run:failed', self)
             raise FailedRunError()
-
+        #AI
+        
         self.emit('run:complete', self, i)
         self.log.info('Run %d complete' % i)
         mkdir(outdir)
@@ -348,8 +363,15 @@ class Experiment(Logger, EventEmitter):
             self.write_field_table(outdir)
             self.write_diag_table(outdir)
             self.codebase.write_source_control_status(P(outdir, 'git_hash_used.txt'))
-            sh.cp([self.rundir + "/logfile*", outdir]) # new line
+            # sh.cp([self.rundir + "/logfile*", outdir]) # new line
 
+            # AI
+            logfiles = glob.glob(P(self.rundir, 'logfile*'))
+            if logfiles:
+                sh.cp(logfiles, outdir)
+            else:
+                self.log.warning('No logfile* found in %r to copy' % self.rundir)
+            #AI
         self.clear_rundir()
         self.emit('run:finished', self, i)
         return True

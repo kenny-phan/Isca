@@ -22,11 +22,11 @@ cb = IscaCodeBase.from_directory(GFDL_BASE)
 
 # create an Experiment object to handle the configuration of model parameters
 # and output diagnostics
-exp = Experiment('giant_planet_test_experiment', codebase=cb)
+exp = Experiment('scratch_giant_planet_test_experiment', codebase=cb)
 
 #Tell model how to write diagnostics
 diag = DiagTable()
-diag.add_file('atmos_daily', 50, 'days', time_units='days')
+diag.add_file('atmos_daily', 30, 'days', time_units='days')
 # every 1 days, output
 #Tell model which diagnostics to write
 diag.add_field('dynamics', 'ps', time_avg=True)
@@ -48,7 +48,7 @@ exp.clear_rundir()
 #s Namelist changes from default values
 exp.namelist = namelist = Namelist({
     'main_nml': {
-     'days'   : 1000,	
+     'days'   : 30,	
      'hours'  : 0,
      'minutes': 0,
      'seconds': 0,			
@@ -101,7 +101,7 @@ exp.namelist = namelist = Namelist({
 
     #Use a large mixed-layer depth, and the Albedo of the CTRL case in Jucker & Gerber, 2017
     'mixed_layer_nml': {
-        'tconst' : 165, #285.,
+        'tconst' : 285.,
         'prescribe_initial_dist':True,
         'evaporation':True,        
     },
@@ -161,8 +161,8 @@ exp.namelist = namelist = Namelist({
         'damping_order': 4,             
         'water_correction_limit': 200.e2,
         'reference_sea_level_press':1.0e5,
-        # 'num_levels':40,
-        'valid_range_t':[0.,1000.],
+        'num_levels':40,
+        'valid_range_t':[50.,800.],
         'initial_sphum':[2.e-6],
         'vert_coord_option':'even_sigma', #Use equally-spaced sigma levels
         'surf_res':0.1, #Parameter for setting vertical distribution of sigma levels
@@ -239,5 +239,5 @@ if __name__=="__main__":
     cb.compile()  # compile the source code to working directory $GFDL_WORK/codebase
 
     exp.run(1, use_restart=False, overwrite_data=True, num_cores=NCORES)
-    for i in range(2,11):
+    for i in range(2,121):
         exp.run(i, num_cores=NCORES)
